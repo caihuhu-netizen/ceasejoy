@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hello World</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #1a1a2e, #16213e, #0f3460);
+            font-family: 'Arial', sans-serif;
+        }
+        .container {
+            text-align: center;
+            color: white;
+        }
+        h1 {
+            font-size: 5rem;
+            font-weight: bold;
+            background: linear-gradient(90deg, #e94560, #f5a623, #f5a623, #e94560);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: glow 2s ease-in-out infinite alternate;
+        }
+        @keyframes glow {
+            from { filter: drop-shadow(0 0 10px #e94560); }
+            to   { filter: drop-shadow(0 0 30px #f5a623); }
+        }
+        p {
+            margin-top: 1rem;
+            font-size: 1.2rem;
+            color: #aaa;
+        }
+        .tiger { font-size: 3rem; margin-top: 1.5rem; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Hello World</h1>
+        <p>虎弟弟的第一个页面 🚀</p>
+        <div class="tiger">🐯</div>
+    </div>
+</body>
+</html>
